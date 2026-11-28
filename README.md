@@ -15,7 +15,6 @@ Platform undangan pernikahan digital untuk pasar Indonesia. Live di production.
 ```
 FastAPI + PostgreSQL      API & data layer
 Cloudflare Tunnel         edge + TLS without opening ports
-Duitku                    payment gateway integration
 systemd user units        service supervision
 encrypted backup vault    off-host schedule
 ```
