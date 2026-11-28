@@ -21,12 +21,30 @@ encrypted backup vault    off-host schedule
 
 Dijalankan di satu VPS 3.6 GB — semua komponen diukur, bukan ditebak.
 
-### HGROUTIQ — *in development*
+### [HGROUTIQ](https://github.com/gfazhqi/hgroutiq) — lightweight LLM router in Go
 
-Sedang dibangun. Belum ada repo publik maupun rilis; akan diumumkan di sini
-begitu ada yang layak ditunjukkan.
+Single-binary OpenAI-compatible gateway that sits in front of many upstreams.
+Built as a lighter alternative to [9router](https://github.com/decolua/9router):
+no Node.js, no external runtime, low memory.
 
----
+```
+client ──▶ HGROUTIQ :20501 ──┬──▶ upstream A (key pool)
+  (any OpenAI SDK)           ├──▶ upstream B (key pool)
+                             └──▶ upstream C (key pool)
+                                    ▲
+                              key pool + cooldown + proxy rotator
+```
+
+```
+Key pool with cooldown     failed keys (401/429) auto-skipped, then retried
+Proxy rotation             per-request egress pool with independent cooldown
+Web console                live pool dashboard, SSE traffic pulse, playground
+Per-request jailbreak      inject a system-prompt profile via one body field
+900 KB body limit          9router chokes near 1 MB; this does not
+Chrome TLS fingerprint     bogdanfinn/tls-client for browser-grade handshakes
+```
+
+Go · `net/http` + SSE · embedded static console · systemd unit included
 
 ---
 
@@ -44,7 +62,7 @@ begitu ada yang layak ditunjukkan.
 | Public commits | **297** |
 | Active year | 2026 — 291 commits |
 | Primary language | Python — 11 repositories |
-| Also building in | TypeScript (3), MQL5, JavaScript, HTML |
+| Also building in | TypeScript (3), Go, MQL5, JavaScript, HTML |
 | Account since | March 2024 |
 
 ---
@@ -53,6 +71,7 @@ begitu ada yang layak ditunjukkan.
 
 ```
 Python        FastAPI · asyncio · systemd · PostgreSQL · SQLite
+Go            net/http · SSE · single-binary services · embedded assets
 Infra         Linux · Docker · Cloudflare Tunnel · nginx · WARP
 Reverse       HTTP protocol analysis · JS deobfuscation · pure-protocol clients
 Frontend      TypeScript · Next.js · Tailwind
