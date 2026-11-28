@@ -29,15 +29,6 @@ begitu ada yang layak ditunjukkan.
 
 ---
 
-## 📦 Shipped
-
-| Proyek | Isi |
-|---|---|
-| [xau-hf-scalper](https://github.com/gfazhqi/xau-hf-scalper) | XAUUSD high-frequency scalper, MQL5. Tick-level entry, session filter, risk cap per trade |
-| [alche-meme-sniper](https://github.com/gfazhqi/alche-meme-sniper) | Solana / Pump.fun market integration — live pool detection |
-| [threlay](https://github.com/gfazhqi/threlay) | OpenAI-compatible relay: per-key health tracking, upstream rotation, budget enforcement |
-| [bypass-inventory](https://github.com/gfazhqi/bypass-inventory) | Inventaris solver captcha — Turnstile pure-protocol, Funcaptcha, reCAPTCHA, PX |
-
 ---
 
 ## 📊 Statistics
