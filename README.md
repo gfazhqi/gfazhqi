@@ -1,34 +1,69 @@
 ### Hi, I'm Gafar 👋
 
-Backend & infrastructure engineer from Indonesia. I build production systems —
-mostly Python, mostly self-hosted, mostly things that need to keep running when
-nobody is watching.
+Backend & infrastructure engineer from Jakarta, Indonesia. I build production
+systems that stay up when nobody is watching — Python services, self-hosted
+infrastructure, and trading tooling.
 
 ---
 
-**Currently building**
+## 🚧 Building
 
-**[RangkaiJanji](https://rangkaijanji.my.id)** — digital wedding invitation platform.
-FastAPI + Postgres, Cloudflare Tunnel for edge, Duitku for payments, running on a
-single 3.6 GB VPS with systemd user units and encrypted backup vaults.
+### [RangkaiJanji](https://rangkaijanji.my.id) — digital wedding invitations
 
-**[xau-hf-scalper](https://github.com/gfazhqi/xau-hf-scalper)** — XAUUSD high-frequency
-scalping EA in MQL5. Tick-level entry logic, session filters, risk caps per trade.
-
-**[alche-meme-sniper](https://github.com/gfazhqi/alche-meme-sniper)** — Solana / Pump.fun
-market integration. Live pool detection and execution.
-
-**[threlay](https://github.com/gfazhqi/threlay)** — OpenAI-compatible relay with
-per-key health tracking, upstream rotation, and budget enforcement. Keeps a
-multi-provider inference path alive when individual keys get rate-limited or flagged.
-
----
-
-**What I work with**
+Platform undangan pernikahan digital untuk pasar Indonesia. Live di production.
 
 ```
-Python        FastAPI · asyncio · systemd · Postgres · SQLite
-Infra         Linux · Docker · Cloudflare Tunnel · WARP · nginx
+FastAPI + PostgreSQL      API & data layer
+Cloudflare Tunnel         edge + TLS without opening ports
+Duitku                    payment gateway integration
+systemd user units        service supervision
+encrypted backup vault    off-host schedule
+```
+
+Dijalankan di satu VPS 3.6 GB — semua komponen diukur, bukan ditebak.
+
+### HGROUTIQ — *in development*
+
+Sedang dibangun. Belum ada repo publik maupun rilis; akan diumumkan di sini
+begitu ada yang layak ditunjukkan.
+
+---
+
+## 📦 Shipped
+
+| Proyek | Isi |
+|---|---|
+| [xau-hf-scalper](https://github.com/gfazhqi/xau-hf-scalper) | XAUUSD high-frequency scalper, MQL5. Tick-level entry, session filter, risk cap per trade |
+| [alche-meme-sniper](https://github.com/gfazhqi/alche-meme-sniper) | Solana / Pump.fun market integration — live pool detection |
+| [threlay](https://github.com/gfazhqi/threlay) | OpenAI-compatible relay: per-key health tracking, upstream rotation, budget enforcement |
+| [bypass-inventory](https://github.com/gfazhqi/bypass-inventory) | Inventaris solver captcha — Turnstile pure-protocol, Funcaptcha, reCAPTCHA, PX |
+
+---
+
+## 📊 Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=gfazhqi&show_icons=true&theme=transparent&hide_title=true&hide_rank=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gfazhqi&layout=compact&theme=transparent&hide_title=true&langs_count=6" alt="Top languages" />
+</p>
+
+**Verified figures** — read from the GitHub API, not estimated:
+
+| Metric | Value |
+|---|---|
+| Public commits | **297** |
+| Active year | 2026 — 291 commits |
+| Primary language | Python — 11 repositories |
+| Also building in | TypeScript (3), MQL5, JavaScript, HTML |
+| Account since | March 2024 |
+
+---
+
+## 🛠 Tech I actually run
+
+```
+Python        FastAPI · asyncio · systemd · PostgreSQL · SQLite
+Infra         Linux · Docker · Cloudflare Tunnel · nginx · WARP
 Reverse       HTTP protocol analysis · JS deobfuscation · pure-protocol clients
 Frontend      TypeScript · Next.js · Tailwind
 Trading       MQL5 · Solana RPC · market data pipelines
@@ -36,14 +71,13 @@ Trading       MQL5 · Solana RPC · market data pipelines
 
 ---
 
-**How I build**
+## 🧭 How I work
 
-Everything I run is measured, not guessed. When a solver breaks I read the
-deobfuscated JavaScript; when a service dies I read the kernel log; when a
-number looks wrong I verify it against the source of truth before shipping.
-Most of my infrastructure notes live as versioned runbooks next to the code
-that needs them.
+Every claim I make is backed by a measurement. When a solver breaks I read the
+deobfuscated JavaScript. When a service dies I read the kernel log. When a number
+looks wrong I check it against the source of truth before shipping it. The
+runbooks live in the repo next to the code that needs them.
 
 ---
 
-<sub>Jakarta, Indonesia · open to interesting backend & infra work</sub>
+<sub>Jakarta, Indonesia · open to backend & infrastructure work</sub>
